@@ -1,5 +1,5 @@
 {% set name = "sas7bdat" %}
-{% set version = "2.2.3" %}
+{% set version = "2.3.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/sas7bdat-{{ version }}.tar.gz
-  sha256: 484c609d962442203c15bc719a638de992a23cd13bc1971a5af6dfb0daf9f797
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sas7bdat-{{ version }}.tar.gz
+  sha256: ed8bfe652c7e8bb8e8db788da5680fdbe1dada2361ee00fb7eeda032e7388f3d
 
 build:
   number: 0

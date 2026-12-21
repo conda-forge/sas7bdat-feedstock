@@ -1,0 +1,45 @@
+schema_version: 1
+
+context:
+  version: "2.3.0"
+
+package:
+  name: sas7bdat
+  version: ${{ version }}
+
+source:
+  url: https://pypi.org/packages/source/s/sas7bdat/sas7bdat-${{ version }}.tar.gz
+  sha256: ed8bfe652c7e8bb8e8db788da5680fdbe1dada2361ee00fb7eeda032e7388f3d
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools
+  run:
+    - python >=${{ python_min }}
+    - six >=1.8.0
+
+tests:
+  - python:
+      imports:
+        - sas7bdat
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://bitbucket.org/jaredhobbs/sas7bdat
+  summary: A sas7bdat file reader for Python
+  license: MIT
+  license_file: LICENSE
+
+extra:
+  recipe-maintainers:
+    - izahn

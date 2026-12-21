@@ -188,4 +188,5 @@ Feedstock Maintainers
 =====================
 
 * [@izahn](https://github.com/izahn/)
+* [@soapy1](https://github.com/soapy1/)
 
